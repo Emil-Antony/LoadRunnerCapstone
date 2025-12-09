@@ -1,0 +1,8 @@
+﻿"Transaction Name","Number of Transactions"
+"AddtoCart_Transaction","126"
+"BuyItem_Transaction","126"
+"Home_Transaction","126"
+"Login_Transaction","126"
+"Logout_Transaction","126"
+"vuser_end_Transaction","50"
+"vuser_init_Transaction","50"

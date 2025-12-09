@@ -1,0 +1,33 @@
+[Scenario]
+Product=LoadRunner Controller
+Version=2023.0.0.0
+Path=Scenario1
+Subject=
+Result_file=D:\New folder\result3\result3.lrr
+Description=
+ResultName=result3
+Time_Zone=-19800
+Start_time=1765268313
+Daylight_Bias=0
+Stop_time=1765268497
+[Configuration]
+Public_local=1
+Is_mix=1
+Is_runner_file=0
+Runner_file=
+[Running_mode]
+Start_reason=By command
+Stop_reason=By a user
+[Data Collection]
+FullData=1
+[Scenario_summary]
+Scenario Type=Manual Scenario
+Goal Profile Name=Schedule 1
+Mode=Scenario Scheduling
+Scenario Duration=Start 20 Vusers simultaneously; Start 30 Vusers: 4 every 00:00:15 (HH:MM:SS); Run for 00:00:30 (HH:MM:SS); Stop all Vusers simultaneously
+Load Behavior=Initialize each Vuser just before it runs
+Global Schedule=ST20;ST30_4E15;R30;SP50;
+[Scripts]
+loadrunnerproject=C:\Users\Administrator\Documents\VuGen\Scripts\loadrunnerproject\loadrunnerproject.usr
+[Scripts_types]
+loadrunnerproject=Multi+QTWeb
