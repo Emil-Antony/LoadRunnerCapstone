@@ -1,0 +1,13 @@
+Start auto log messages stack - Iteration 9.	[MsgId: MMSG-10545]
+Home.c(299): Registering web_url("top-menu-background.png") was successful  	[MsgId: MMSG-26390]
+Home.c(307): web_url("top-menu-list-image.png") started  	[MsgId: MMSG-26355]
+Home.c(307): Registering web_url("top-menu-list-image.png") was successful  	[MsgId: MMSG-26390]
+Home.c(315): web_url("top-menu-list-image-hover.png") started  	[MsgId: MMSG-26355]
+Home.c(315): Registering web_url("top-menu-list-image-hover.png") was successful  	[MsgId: MMSG-26390]
+Home.c(323): web_concurrent_end started  	[MsgId: MMSG-26355]
+Home.c(323): web_concurrent_end was successful, 1369 body bytes, 1116 header bytes  	[MsgId: MMSG-26386]
+Home.c(325): lr_think_time: 15.00 seconds.	[MsgId: MMSG-15948]
+Home.c(327): web_url("Notebooks") started  	[MsgId: MMSG-26355]
+Home.c(327): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/notebooks"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+

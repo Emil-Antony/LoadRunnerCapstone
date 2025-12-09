@@ -1,0 +1,12 @@
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Starting action Home.	[MsgId: MMSG-15919]
+Home.c(4): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Home.c(4): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Home.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+Home.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+Home.c(9): web_url("demowebshop.tricentis.com") started  	[MsgId: MMSG-26355]
+Home.c(9): Redirecting "http://demowebshop.tricentis.com/" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Home.c(9): To location "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26693]
+Home.c(9): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
